@@ -1,0 +1,43 @@
+# Python
+
+**pycache**/
+*.py[cod]
+*$py.class
+
+# Virtual Environment
+
+venv/
+env/
+ENV/
+
+# IDE Files
+
+.vscode/
+.idea/
+
+# Streamlit
+
+.streamlit/
+
+# Environment Variables
+
+.env
+
+# Data Files (keep sample data if desired)
+
+data/*.csv
+
+# OS Files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Python Distribution
+
+build/
+dist/
+*.egg-info/
